@@ -1,6 +1,6 @@
 ---
 title: "A tormenta de Saul"
-date: 2026-06-22
+date: 2026-11-23
 tema: "Vida com Deus"
 resumo: "É possível avançar aos olhos dos homens e, ao mesmo tempo, caminhar para trás diante de Deus. A história de Saul é um espelho e um convite a voltar."
 imagem: /imagens/a-tormenta-de-saul.jpg
